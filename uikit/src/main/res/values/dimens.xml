@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Отступы -->
+    <dimen name="spacing_4">4dp</dimen>
+    <dimen name="spacing_8">8dp</dimen>
+    <dimen name="spacing_12">12dp</dimen>
+    <dimen name="spacing_16">16dp</dimen>
+    <dimen name="spacing_24">24dp</dimen>
+    <dimen name="spacing_32">32dp</dimen>
+    <dimen name="spacing_48">48dp</dimen>
+
+    <!-- Радиусы углов -->
+    <dimen name="radius_small">8dp</dimen>
+    <dimen name="radius_medium">10dp</dimen>
+    <dimen name="radius_large">16dp</dimen>
+    <dimen name="radius_button">999dp</dimen>   <!-- полностью скруглённая кнопка -->
+
+    <!-- Высота компонентов -->
+    <dimen name="button_height">58dp</dimen>
+    <dimen name="input_height">56dp</dimen>
+    <dimen name="bottom_bar_height">80dp</dimen>
+</resources>

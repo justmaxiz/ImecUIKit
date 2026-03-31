@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/imec_tertiary_button"
+        android:layout_width="wrap_content"
+        android:layout_height="@dimen/button_height"
+
+        android:textAppearance="@style/TextAppearance.Imec.Body"
+        android:textColor="@color/text_primary"
+
+        app:backgroundTint="@android:color/transparent"
+        app:strokeColor="@android:color/transparent"
+        app:strokeWidth="0dp"
+
+        app:iconTint="@color/color_primary"
+        app:iconGravity="start"
+        app:iconPadding="8dp"
+
+        style="@style/Widget.MaterialComponents.Button.TextButton" />
+
+</merge>

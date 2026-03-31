@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- === Основной брендовый цвет (розовый — используется везде на экранах) === -->
+    <color name="color_primary">#FA5176</color>           <!-- Accent / Let's Combati! button, timer, bottom bar -->
+    <color name="color_primary_variant">#FF4D6F</color>   <!-- чуть другой оттенок для pressed/hover -->
+    <color name="color_on_primary">#FFFFFF</color>        <!-- текст на primary (белый) -->
+
+    <!-- === Второстепенный акцент (синий из палитры) === -->
+    <color name="color_accent_blue">#007AFF</color>
+    <color name="color_accent_inactive">#A0C4FF</color>
+
+    <!-- === Нейтральные цвета === -->
+    <color name="color_background">#FFFFFF</color>
+    <color name="color_surface">#F8F9FA</color>           <!-- фон input, карточек -->
+
+    <!-- === Текст === -->
+    <color name="text_primary">#1C1C1E</color>            <!-- основной чёрный текст -->
+    <color name="text_secondary">#8E8E93</color>          <!-- серый для описаний, caption -->
+    <color name="text_placeholder">#C7C7CC</color>        <!-- placeholder в полях ввода -->
+    <color name="text_disabled">#A8A8A8</color>
+    <color name="text_white">#FFFFFF</color>
+
+    <!-- === Состояния === -->
+    <color name="color_error">#FF3B30</color>
+    <color name="color_success">#34C759</color>
+
+    <!-- === Границы и линии === -->
+    <color name="color_stroke">#E5E5EA</color>            <!-- stroke input, card, divider -->
+    <color name="color_stroke_focused">#007AFF</color>
+    
+    <color name="color_black">#2D2C2C</color>
+    <color name="color_white">#40000000</color>
+</resources>

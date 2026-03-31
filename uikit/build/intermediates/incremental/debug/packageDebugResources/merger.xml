@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merger version="3"><dataSet aapt-namespace="http://schemas.android.com/apk/res-auto" config="main$Generated" generated="true" ignore_pattern="!.svn:!.git:!.ds_store:!*.scc:.*:&lt;dir>_*:!CVS:!thumbs.db:!picasa.ini:!*~"><source path="D:\relax\Saransk\UIKit\uikit\src\main\res"/></dataSet><dataSet aapt-namespace="http://schemas.android.com/apk/res-auto" config="main" generated-set="main$Generated" ignore_pattern="!.svn:!.git:!.ds_store:!*.scc:.*:&lt;dir>_*:!CVS:!thumbs.db:!picasa.ini:!*~:!&lt;dir>navigation"><source path="D:\relax\Saransk\UIKit\uikit\src\main\res"><file name="bg_circle_pink" path="D:\relax\Saransk\UIKit\uikit\src\main\res\drawable\bg_circle_pink.xml" qualifiers="" type="drawable"/><file name="bg_dot" path="D:\relax\Saransk\UIKit\uikit\src\main\res\drawable\bg_dot.xml" qualifiers="" type="drawable"/><file name="ic_dropdown" path="D:\relax\Saransk\UIKit\uikit\src\main\res\drawable\ic_dropdown.xml" qualifiers="" type="drawable"/><file name="ic_landing_card_arrow" path="D:\relax\Saransk\UIKit\uikit\src\main\res\drawable\ic_landing_card_arrow.xml" qualifiers="" type="drawable"/><file name="ic_launcher_background" path="D:\relax\Saransk\UIKit\uikit\src\main\res\drawable\ic_launcher_background.xml" qualifiers="" type="drawable"/><file name="ic_launcher_foreground" path="D:\relax\Saransk\UIKit\uikit\src\main\res\drawable\ic_launcher_foreground.xml" qualifiers="" type="drawable"/><file name="ic_logout" path="D:\relax\Saransk\UIKit\uikit\src\main\res\drawable\ic_logout.xml" qualifiers="" type="drawable"/><file name="ic_nav_chat" path="D:\relax\Saransk\UIKit\uikit\src\main\res\drawable\ic_nav_chat.xml" qualifiers="" type="drawable"/><file name="ic_nav_discover" path="D:\relax\Saransk\UIKit\uikit\src\main\res\drawable\ic_nav_discover.xml" qualifiers="" type="drawable"/><file name="ic_nav_profile" path="D:\relax\Saransk\UIKit\uikit\src\main\res\drawable\ic_nav_profile.xml" qualifiers="" type="drawable"/><file name="ic_nav_schedule" path="D:\relax\Saransk\UIKit\uikit\src\main\res\drawable\ic_nav_schedule.xml" qualifiers="" type="drawable"/><file name="ic_nav_statistics" path="D:\relax\Saransk\UIKit\uikit\src\main\res\drawable\ic_nav_statistics.xml" qualifiers="" type="drawable"/><file name="image_landing_card" path="D:\relax\Saransk\UIKit\uikit\src\main\res\drawable\image_landing_card.png" qualifiers="" type="drawable"/><file name="input_bottom_line" path="D:\relax\Saransk\UIKit\uikit\src\main\res\drawable\input_bottom_line.xml" qualifiers="" type="drawable"/><file name="navbar" path="D:\relax\Saransk\UIKit\uikit\src\main\res\drawable\navbar.xml" qualifiers="" type="drawable"/><file name="timer_background" path="D:\relax\Saransk\UIKit\uikit\src\main\res\drawable\timer_background.xml" qualifiers="" type="drawable"/><file name="poppins_bold" path="D:\relax\Saransk\UIKit\uikit\src\main\res\font\poppins_bold.ttf" qualifiers="" type="font"/><file name="poppins_extrabold" path="D:\relax\Saransk\UIKit\uikit\src\main\res\font\poppins_extrabold.ttf" qualifiers="" type="font"/><file name="poppins_medium" path="D:\relax\Saransk\UIKit\uikit\src\main\res\font\poppins_medium.ttf" qualifiers="" type="font"/><file name="poppins_regular" path="D:\relax\Saransk\UIKit\uikit\src\main\res\font\poppins_regular.ttf" qualifiers="" type="font"/><file name="poppins_semibold" path="D:\relax\Saransk\UIKit\uikit\src\main\res\font\poppins_semibold.ttf" qualifiers="" type="font"/><file name="view_imec_bottom_bar" path="D:\relax\Saransk\UIKit\uikit\src\main\res\layout\view_imec_bottom_bar.xml" qualifiers="" type="layout"/><file name="view_imec_button" path="D:\relax\Saransk\UIKit\uikit\src\main\res\layout\view_imec_button.xml" qualifiers="" type="layout"/><file name="view_imec_checkbox" path="D:\relax\Saransk\UIKit\uikit\src\main\res\layout\view_imec_checkbox.xml" qualifiers="" type="layout"/><file name="view_imec_input" path="D:\relax\Saransk\UIKit\uikit\src\main\res\layout\view_imec_input.xml" qualifiers="" type="layout"/><file name="view_imec_landing_card" path="D:\relax\Saransk\UIKit\uikit\src\main\res\layout\view_imec_landing_card.xml" qualifiers="" type="layout"/><file name="view_imec_pagination" path="D:\relax\Saransk\UIKit\uikit\src\main\res\layout\view_imec_pagination.xml" qualifiers="" type="layout"/><file name="view_imec_select" path="D:\relax\Saransk\UIKit\uikit\src\main\res\layout\view_imec_select.xml" qualifiers="" type="layout"/><file name="view_imec_tertiary_button" path="D:\relax\Saransk\UIKit\uikit\src\main\res\layout\view_imec_tertiary_button.xml" qualifiers="" type="layout"/><file name="view_imec_timer" path="D:\relax\Saransk\UIKit\uikit\src\main\res\layout\view_imec_timer.xml" qualifiers="" type="layout"/><file name="bottom_nav_menu" path="D:\relax\Saransk\UIKit\uikit\src\main\res\menu\bottom_nav_menu.xml" qualifiers="" type="menu"/><file name="ic_launcher" path="D:\relax\Saransk\UIKit\uikit\src\main\res\mipmap-anydpi\ic_launcher.xml" qualifiers="anydpi-v4" type="mipmap"/><file name="ic_launcher_round" path="D:\relax\Saransk\UIKit\uikit\src\main\res\mipmap-anydpi\ic_launcher_round.xml" qualifiers="anydpi-v4" type="mipmap"/><file name="ic_launcher" path="D:\relax\Saransk\UIKit\uikit\src\main\res\mipmap-hdpi\ic_launcher.webp" qualifiers="hdpi-v4" type="mipmap"/><file name="ic_launcher_round" path="D:\relax\Saransk\UIKit\uikit\src\main\res\mipmap-hdpi\ic_launcher_round.webp" qualifiers="hdpi-v4" type="mipmap"/><file name="ic_launcher" path="D:\relax\Saransk\UIKit\uikit\src\main\res\mipmap-mdpi\ic_launcher.webp" qualifiers="mdpi-v4" type="mipmap"/><file name="ic_launcher_round" path="D:\relax\Saransk\UIKit\uikit\src\main\res\mipmap-mdpi\ic_launcher_round.webp" qualifiers="mdpi-v4" type="mipmap"/><file name="ic_launcher" path="D:\relax\Saransk\UIKit\uikit\src\main\res\mipmap-xhdpi\ic_launcher.webp" qualifiers="xhdpi-v4" type="mipmap"/><file name="ic_launcher_round" path="D:\relax\Saransk\UIKit\uikit\src\main\res\mipmap-xhdpi\ic_launcher_round.webp" qualifiers="xhdpi-v4" type="mipmap"/><file name="ic_launcher" path="D:\relax\Saransk\UIKit\uikit\src\main\res\mipmap-xxhdpi\ic_launcher.webp" qualifiers="xxhdpi-v4" type="mipmap"/><file name="ic_launcher_round" path="D:\relax\Saransk\UIKit\uikit\src\main\res\mipmap-xxhdpi\ic_launcher_round.webp" qualifiers="xxhdpi-v4" type="mipmap"/><file name="ic_launcher" path="D:\relax\Saransk\UIKit\uikit\src\main\res\mipmap-xxxhdpi\ic_launcher.webp" qualifiers="xxxhdpi-v4" type="mipmap"/><file name="ic_launcher_round" path="D:\relax\Saransk\UIKit\uikit\src\main\res\mipmap-xxxhdpi\ic_launcher_round.webp" qualifiers="xxxhdpi-v4" type="mipmap"/><file path="D:\relax\Saransk\UIKit\uikit\src\main\res\values\attrs.xml" qualifiers=""><declare-styleable name="ImecButton">
+        <attr format="string" name="android:text"/>
+    </declare-styleable><declare-styleable name="ImecTertiaryButton">
+        <attr format="string" name="android:text"/>
+        <attr format="reference" name="icon"/>        
+        <attr format="dimension" name="iconPadding"/>   
+        <attr name="iconGravity"/>
+    </declare-styleable><declare-styleable name="ImecInput">
+        <attr format="string" name="android:hint"/>
+        <attr format="string" name="android:text"/>
+        <attr format="boolean" name="android:enabled"/>
+        <attr name="android:maxLines"/>
+    </declare-styleable><declare-styleable name="ImecCheckbox">
+        <attr format="boolean" name="android:checked"/>
+    </declare-styleable><declare-styleable name="ImecTimer">
+        <attr format="string" name="title_text"/>
+        <attr format="integer" name="initial_seconds"/>
+    </declare-styleable><declare-styleable name="ImecSelect">
+        <attr format="string" name="select_label"/>
+        <attr format="string" name="select_hint"/>
+    </declare-styleable><declare-styleable name="ImecLandingCard">
+        <attr format="string" name="landing_title"/>
+        <attr format="string" name="landing_subtitle"/>
+        <attr format="reference" name="landing_image"/>
+    </declare-styleable></file><file path="D:\relax\Saransk\UIKit\uikit\src\main\res\values\colors.xml" qualifiers=""><color name="color_primary">#FA5176</color><color name="color_primary_variant">#FF4D6F</color><color name="color_on_primary">#FFFFFF</color><color name="color_accent_blue">#007AFF</color><color name="color_accent_inactive">#A0C4FF</color><color name="color_background">#FFFFFF</color><color name="color_surface">#F8F9FA</color><color name="text_primary">#1C1C1E</color><color name="text_secondary">#8E8E93</color><color name="text_placeholder">#C7C7CC</color><color name="text_disabled">#A8A8A8</color><color name="text_white">#FFFFFF</color><color name="color_error">#FF3B30</color><color name="color_success">#34C759</color><color name="color_stroke">#E5E5EA</color><color name="color_stroke_focused">#007AFF</color><color name="color_black">#2D2C2C</color><color name="color_white">#40000000</color></file><file path="D:\relax\Saransk\UIKit\uikit\src\main\res\values\dimens.xml" qualifiers=""><dimen name="spacing_4">4dp</dimen><dimen name="spacing_8">8dp</dimen><dimen name="spacing_12">12dp</dimen><dimen name="spacing_16">16dp</dimen><dimen name="spacing_24">24dp</dimen><dimen name="spacing_32">32dp</dimen><dimen name="spacing_48">48dp</dimen><dimen name="radius_small">8dp</dimen><dimen name="radius_medium">10dp</dimen><dimen name="radius_large">16dp</dimen><dimen name="radius_button">999dp</dimen><dimen name="button_height">58dp</dimen><dimen name="input_height">56dp</dimen><dimen name="bottom_bar_height">80dp</dimen></file><file path="D:\relax\Saransk\UIKit\uikit\src\main\res\values\refs.xml" qualifiers=""/><file path="D:\relax\Saransk\UIKit\uikit\src\main\res\values\strings.xml" qualifiers=""><string name="app_name">UIKitLibrary</string></file><file path="D:\relax\Saransk\UIKit\uikit\src\main\res\values\styles.xml" qualifiers=""><style name="TextAppearance.Imec.Timer" parent="android:TextAppearance">
+        <item name="android:textSize">30sp</item>
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:fontFamily">@font/poppins_bold</item>
+    </style><style name="TextAppearance.Imec.Title1" parent="android:TextAppearance">
+        <item name="android:textSize">24sp</item>
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:fontFamily">@font/poppins_extrabold</item>
+    </style><style name="TextAppearance.Imec.Title1.Semibold">
+        <item name="android:fontFamily">@font/poppins_semibold</item>
+    </style><style name="TextAppearance.Imec.Title2" parent="android:TextAppearance">
+        <item name="android:textSize">20sp</item>
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:fontFamily">@font/poppins_extrabold</item>
+    </style><style name="TextAppearance.Imec.Title2.Semibold">
+        <item name="android:fontFamily">@font/poppins_semibold</item>
+    </style><style name="TextAppearance.Imec.Title2.Regular">
+        <item name="android:fontFamily">@font/poppins_regular</item>
+    </style><style name="TextAppearance.Imec.Title3" parent="android:TextAppearance">
+        <item name="android:textSize">17sp</item>
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:fontFamily">@font/poppins_semibold</item>
+    </style><style name="TextAppearance.Imec.Title3.Semibold">
+        <item name="android:fontFamily">@font/poppins_medium</item>
+    </style><style name="TextAppearance.Imec.Title3.Regular">
+        <item name="android:fontFamily">@font/poppins_regular</item>
+    </style><style name="TextAppearance.Imec.Headline" parent="android:TextAppearance">
+        <item name="android:textSize">16sp</item>
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:fontFamily">@font/poppins_medium</item>
+    </style><style name="TextAppearance.Imec.Headline.Regular">
+        <item name="android:fontFamily">@font/poppins_regular</item>
+    </style><style name="TextAppearance.Imec.Body" parent="android:TextAppearance">
+        <item name="android:textSize">15sp</item>
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:fontFamily">@font/poppins_medium</item>
+    </style><style name="TextAppearance.Imec.Body.Regular">
+        <item name="android:fontFamily">@font/poppins_regular</item>
+    </style><style name="TextAppearance.Imec.Caption" parent="android:TextAppearance">
+        <item name="android:textSize">14sp</item>
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:fontFamily">@font/poppins_semibold</item>
+    </style><style name="TextAppearance.Imec.Caption.Regular">
+        <item name="android:fontFamily">@font/poppins_regular</item>
+    </style><style name="TextAppearance.Imec.Caption2" parent="android:TextAppearance">
+        <item name="android:textSize">12sp</item>
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:fontFamily">@font/poppins_bold</item>
+    </style><style name="TextAppearance.Imec.Caption2.Regular">
+        <item name="android:fontFamily">@font/poppins_regular</item>
+    </style><style name="TextAppearance.Imec.Caption3" parent="android:TextAppearance">
+        <item name="android:textSize">10sp</item>
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:fontFamily">@font/poppins_regular</item>
+    </style><style name="BottomNav.Inactive" parent="android:TextAppearance">
+        <item name="android:textSize">10sp</item>
+        <item name="android:fontFamily">@font/poppins_regular</item>
+    </style><style name="BottomNav.Active" parent="android:TextAppearance">
+        <item name="android:textSize">12sp</item>
+        <item name="android:fontFamily">@font/poppins_bold</item>
+    </style><style name="Widget.Imec.Button.Primary" parent="Widget.MaterialComponents.Button">
+        <item name="android:backgroundTint">@color/color_primary</item>
+        <item name="android:textColor">@color/color_on_primary</item>
+        <item name="cornerRadius">@dimen/radius_button</item>
+        <item name="android:textAppearance">@style/TextAppearance.Imec.Caption</item>
+    </style><style name="Widget.Imec.Button.Secondary" parent="Widget.MaterialComponents.Button.OutlinedButton">
+        <item name="android:textColor">@color/color_primary</item>
+        <item name="strokeColor">@color/color_primary</item>
+    </style></file><file path="D:\relax\Saransk\UIKit\uikit\src\main\res\values\themes.xml" qualifiers=""><style name="Theme.ImecUIKit" parent="Theme.MaterialComponents.Light.NoActionBar">
+        <item name="colorPrimary">@color/color_primary</item>
+        <item name="colorOnPrimary">@color/color_on_primary</item>
+        <item name="android:colorBackground">@color/color_background</item>
+        <item name="colorSurface">@color/color_surface</item>
+
+        
+        <item name="android:textAppearance">@style/TextAppearance.Imec.Body</item>
+    </style></file><file name="backup_rules" path="D:\relax\Saransk\UIKit\uikit\src\main\res\xml\backup_rules.xml" qualifiers="" type="xml"/><file name="data_extraction_rules" path="D:\relax\Saransk\UIKit\uikit\src\main\res\xml\data_extraction_rules.xml" qualifiers="" type="xml"/></source></dataSet><dataSet aapt-namespace="http://schemas.android.com/apk/res-auto" config="debug$Generated" generated="true" ignore_pattern="!.svn:!.git:!.ds_store:!*.scc:.*:&lt;dir>_*:!CVS:!thumbs.db:!picasa.ini:!*~"><source path="D:\relax\Saransk\UIKit\uikit\src\debug\res"/></dataSet><dataSet aapt-namespace="http://schemas.android.com/apk/res-auto" config="debug" generated-set="debug$Generated" ignore_pattern="!.svn:!.git:!.ds_store:!*.scc:.*:&lt;dir>_*:!CVS:!thumbs.db:!picasa.ini:!*~:!&lt;dir>navigation"><source path="D:\relax\Saransk\UIKit\uikit\src\debug\res"/></dataSet><dataSet aapt-namespace="http://schemas.android.com/apk/res-auto" config="generated$Generated" generated="true" ignore_pattern="!.svn:!.git:!.ds_store:!*.scc:.*:&lt;dir>_*:!CVS:!thumbs.db:!picasa.ini:!*~"><source path="D:\relax\Saransk\UIKit\uikit\build\generated\res\resValues\debug"/></dataSet><dataSet aapt-namespace="http://schemas.android.com/apk/res-auto" config="generated" generated-set="generated$Generated" ignore_pattern="!.svn:!.git:!.ds_store:!*.scc:.*:&lt;dir>_*:!CVS:!thumbs.db:!picasa.ini:!*~:!&lt;dir>navigation"><source path="D:\relax\Saransk\UIKit\uikit\build\generated\res\resValues\debug"/></dataSet><mergedItems><configuration qualifiers=""><declare-styleable name="ImecTertiaryButton">
+        <attr format="string" name="android:text"/>
+        <attr format="reference" name="icon"/>        
+        <attr format="dimension" name="iconPadding"/>   
+        <attr name="iconGravity"/>
+    </declare-styleable><declare-styleable name="ImecSelect">
+        <attr format="string" name="select_label"/>
+        <attr format="string" name="select_hint"/>
+    </declare-styleable><declare-styleable name="ImecInput">
+        <attr format="string" name="android:hint"/>
+        <attr format="string" name="android:text"/>
+        <attr format="boolean" name="android:enabled"/>
+        <attr name="android:maxLines"/>
+    </declare-styleable><declare-styleable name="ImecTimer">
+        <attr format="string" name="title_text"/>
+        <attr format="integer" name="initial_seconds"/>
+    </declare-styleable><declare-styleable name="ImecCheckbox">
+        <attr format="boolean" name="android:checked"/>
+    </declare-styleable><declare-styleable name="ImecLandingCard">
+        <attr format="string" name="landing_title"/>
+        <attr format="string" name="landing_subtitle"/>
+        <attr format="reference" name="landing_image"/>
+    </declare-styleable><declare-styleable name="ImecButton">
+        <attr format="string" name="android:text"/>
+    </declare-styleable></configuration></mergedItems></merger>

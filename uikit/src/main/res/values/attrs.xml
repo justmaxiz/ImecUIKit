@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Button -->
+    <declare-styleable name="ImecButton">
+        <attr name="android:text" format="string" />
+    </declare-styleable>
+
+    <!-- Tertiary Button -->
+    <declare-styleable name="ImecTertiaryButton">
+        <attr name="android:text" format="string" />
+        <attr name="icon" format="reference" />        <!-- сюда можно передать любую иконку -->
+        <attr name="iconPadding" format="dimension" />   <!-- добавили -->
+        <attr name="iconGravity" />
+    </declare-styleable>
+
+    <!-- Text Input -->
+    <declare-styleable name="ImecInput">
+        <attr name="android:hint" format="string" />
+        <attr name="android:text" format="string" />
+        <attr name="android:enabled" format="boolean" />
+        <attr name="android:maxLines" />
+    </declare-styleable>
+
+    <!-- Checkbox -->
+    <declare-styleable name="ImecCheckbox">
+        <attr name="android:checked" format="boolean" />
+    </declare-styleable>
+    <declare-styleable name="ImecTimer">
+        <attr name="title_text" format="string" />
+        <attr name="initial_seconds" format="integer"/>
+    </declare-styleable>
+    <declare-styleable name="ImecSelect">
+        <attr name="select_label" format="string" />
+        <attr name="select_hint" format="string" />
+    </declare-styleable>
+    <declare-styleable name="ImecLandingCard">
+        <attr name="landing_title" format="string" />
+        <attr name="landing_subtitle" format="string" />
+        <attr name="landing_image" format="reference" />
+    </declare-styleable>
+</resources>

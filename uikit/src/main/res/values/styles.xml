@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="TextAppearance.Imec.Timer" parent="android:TextAppearance">
+        <item name="android:textSize">30sp</item>
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:fontFamily">@font/poppins_bold</item>
+    </style>
+
+    <!-- Title 1 -->
+    <style name="TextAppearance.Imec.Title1" parent="android:TextAppearance">
+        <item name="android:textSize">24sp</item>
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:fontFamily">@font/poppins_extrabold</item>
+    </style>
+    <style name="TextAppearance.Imec.Title1.Semibold">
+        <item name="android:fontFamily">@font/poppins_semibold</item>
+    </style>
+
+    <!-- Title 2 -->
+    <style name="TextAppearance.Imec.Title2" parent="android:TextAppearance">
+        <item name="android:textSize">20sp</item>
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:fontFamily">@font/poppins_extrabold</item>
+    </style>
+    <style name="TextAppearance.Imec.Title2.Semibold">
+        <item name="android:fontFamily">@font/poppins_semibold</item>
+    </style>
+    <style name="TextAppearance.Imec.Title2.Regular">
+        <item name="android:fontFamily">@font/poppins_regular</item>
+    </style>
+
+    <!-- Title 3 -->
+    <style name="TextAppearance.Imec.Title3" parent="android:TextAppearance">
+        <item name="android:textSize">17sp</item>
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:fontFamily">@font/poppins_semibold</item>
+    </style>
+    <style name="TextAppearance.Imec.Title3.Semibold">
+        <item name="android:fontFamily">@font/poppins_medium</item>
+    </style>
+    <style name="TextAppearance.Imec.Title3.Regular">
+        <item name="android:fontFamily">@font/poppins_regular</item>
+    </style>
+
+    <!-- Headline -->
+    <style name="TextAppearance.Imec.Headline" parent="android:TextAppearance">
+        <item name="android:textSize">16sp</item>
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:fontFamily">@font/poppins_medium</item>
+    </style>
+    <style name="TextAppearance.Imec.Headline.Regular">
+        <item name="android:fontFamily">@font/poppins_regular</item>
+    </style>
+
+    <!-- Body -->
+    <style name="TextAppearance.Imec.Body" parent="android:TextAppearance">
+        <item name="android:textSize">15sp</item>
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:fontFamily">@font/poppins_medium</item>
+    </style>
+    <style name="TextAppearance.Imec.Body.Regular">
+        <item name="android:fontFamily">@font/poppins_regular</item>
+    </style>
+
+    <!-- Caption -->
+    <style name="TextAppearance.Imec.Caption" parent="android:TextAppearance">
+        <item name="android:textSize">14sp</item>
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:fontFamily">@font/poppins_semibold</item>
+    </style>
+    <style name="TextAppearance.Imec.Caption.Regular">
+        <item name="android:fontFamily">@font/poppins_regular</item>
+    </style>
+
+    <!-- Caption2 -->
+    <style name="TextAppearance.Imec.Caption2" parent="android:TextAppearance">
+        <item name="android:textSize">12sp</item>
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:fontFamily">@font/poppins_bold</item>
+    </style>
+    <style name="TextAppearance.Imec.Caption2.Regular">
+        <item name="android:fontFamily">@font/poppins_regular</item>
+    </style>
+
+    <style name="TextAppearance.Imec.Caption3" parent="android:TextAppearance">
+        <item name="android:textSize">10sp</item>
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:fontFamily">@font/poppins_regular</item>
+    </style>
+
+    <style name="BottomNav.Inactive" parent="android:TextAppearance">
+        <item name="android:textSize">10sp</item>
+        <item name="android:fontFamily">@font/poppins_regular</item>
+    </style>
+
+    <style name="BottomNav.Active" parent="android:TextAppearance">
+        <item name="android:textSize">12sp</item>
+        <item name="android:fontFamily">@font/poppins_bold</item>
+    </style>
+
+    <!-- Кнопка Primary -->
+    <style name="Widget.Imec.Button.Primary" parent="Widget.MaterialComponents.Button">
+        <item name="android:backgroundTint">@color/color_primary</item>
+        <item name="android:textColor">@color/color_on_primary</item>
+        <item name="cornerRadius">@dimen/radius_button</item>
+        <item name="android:textAppearance">@style/TextAppearance.Imec.Caption</item>
+    </style>
+
+    <!-- Кнопка Secondary (если нужна) -->
+    <style name="Widget.Imec.Button.Secondary" parent="Widget.MaterialComponents.Button.OutlinedButton">
+        <item name="android:textColor">@color/color_primary</item>
+        <item name="strokeColor">@color/color_primary</item>
+    </style>
+</resources>
