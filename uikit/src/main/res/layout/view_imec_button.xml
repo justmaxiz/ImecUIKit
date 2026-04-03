@@ -4,11 +4,11 @@
 
     <com.google.android.material.button.MaterialButton
         android:id="@+id/imec_button"
-        android:layout_width="match_parent"
+        android:layout_width="@dimen/button_width"
         android:layout_height="@dimen/button_height"
-        android:textAppearance="@style/TextAppearance.Imec.Body"
+        android:textAppearance="@style/TextAppearance.Imec.Caption"
         app:cornerRadius="@dimen/radius_button"
-        app:backgroundTint="@color/color_primary"
+        app:backgroundTint="@color/bg_imec_button"
         android:textColor="@color/color_on_primary"
         style="@style/Widget.MaterialComponents.Button" />
 

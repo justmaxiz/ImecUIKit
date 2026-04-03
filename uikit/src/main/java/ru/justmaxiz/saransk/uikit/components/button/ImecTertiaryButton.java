@@ -1,5 +1,6 @@
 package ru.justmaxiz.saransk.uikit.components.button;
 
+import android.annotation.SuppressLint;
 import android.content.Context;
 import android.content.res.TypedArray;
 import android.util.AttributeSet;
@@ -37,6 +38,7 @@ public class ImecTertiaryButton extends FrameLayout {
     }
 
     // Инициализация элемента
+    @SuppressLint("ResourceAsColor")
     private void init(Context context, AttributeSet attrs) {
         LayoutInflater.from(context).inflate(R.layout.view_imec_tertiary_button, this, true);
         button = findViewById(R.id.imec_tertiary_button);
@@ -49,6 +51,9 @@ public class ImecTertiaryButton extends FrameLayout {
             if (text != null) {
                 button.setText(text);
             }
+
+            int textColor = a.getColor(R.styleable.ImecTertiaryButton_android_textColor, R.color.text_primary);
+            button.setTextColor(textColor);
 
             // Поддержка иконки
             int iconRes = a.getResourceId(R.styleable.ImecTertiaryButton_icon, 0);

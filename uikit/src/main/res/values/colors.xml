@@ -2,6 +2,7 @@
 <resources>
     <!-- === Основной брендовый цвет (розовый — используется везде на экранах) === -->
     <color name="color_primary">#FA5176</color>           <!-- Accent / Let's Combati! button, timer, bottom bar -->
+    <color name="color_primary_inactive">#FED4DD</color>
     <color name="color_primary_variant">#FF4D6F</color>   <!-- чуть другой оттенок для pressed/hover -->
     <color name="color_on_primary">#FFFFFF</color>        <!-- текст на primary (белый) -->
 
@@ -19,6 +20,7 @@
     <color name="text_placeholder">#C7C7CC</color>        <!-- placeholder в полях ввода -->
     <color name="text_disabled">#A8A8A8</color>
     <color name="text_white">#FFFFFF</color>
+    <color name="text_gold">#F4C73E</color>
 
     <!-- === Состояния === -->
     <color name="color_error">#FF3B30</color>

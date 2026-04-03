@@ -66,4 +66,8 @@ public class ImecBottomBar extends FrameLayout {
     public void setOnNavigationListener(NavigationBarView.OnItemSelectedListener l) {
         navView.setOnItemSelectedListener(l);
     }
+
+    public BottomNavigationView getStandardNavView() {
+        return navView;
+    }
 }

@@ -44,6 +44,9 @@ public class ImecButton extends FrameLayout {
         if (attrs != null) {
             TypedArray a = context.obtainStyledAttributes(attrs, R.styleable.ImecButton);
 
+            boolean isEnabled = a.getBoolean(R.styleable.ImecButton_android_enabled, true);
+            setEnabled(isEnabled);
+
             // Поддержка android:text прямо в XML
             String text = a.getString(R.styleable.ImecButton_android_text);
             if (text != null) {

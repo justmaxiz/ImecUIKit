@@ -3,12 +3,14 @@ attr icon
 attr iconGravity
 attr iconPadding
 attr initial_seconds
+attr inputType
 attr landing_image
 attr landing_subtitle
 attr landing_title
 attr select_hint
 attr select_label
 attr title_text
+color bg_imec_button
 color color_accent_blue
 color color_accent_inactive
 color color_background
@@ -16,6 +18,7 @@ color color_black
 color color_error
 color color_on_primary
 color color_primary
+color color_primary_inactive
 color color_primary_variant
 color color_stroke
 color color_stroke_focused
@@ -23,12 +26,14 @@ color color_success
 color color_surface
 color color_white
 color text_disabled
+color text_gold
 color text_placeholder
 color text_primary
 color text_secondary
 color text_white
 dimen bottom_bar_height
 dimen button_height
+dimen button_width
 dimen input_height
 dimen radius_button
 dimen radius_large
@@ -43,7 +48,10 @@ dimen spacing_48
 dimen spacing_8
 drawable bg_circle_pink
 drawable bg_dot
+drawable ic_change_appskin
+drawable ic_change_language
 drawable ic_dropdown
+drawable ic_eye
 drawable ic_landing_card_arrow
 drawable ic_launcher_background
 drawable ic_launcher_foreground
@@ -64,6 +72,7 @@ font poppins_regular
 font poppins_semibold
 id background
 id bottom_navigation
+id email
 id fab_container
 id fab_schedule
 id imec_button
@@ -81,12 +90,16 @@ id nav_placeholder
 id nav_profile
 id nav_statistics
 id pagination_container
+id password
+id phone
 id select_clickable_area
 id select_dropdown
 id select_label
 id select_value_text
+id text
 id timer_count
 id timer_title
+id tv_error_message
 layout view_imec_bottom_bar
 layout view_imec_button
 layout view_imec_checkbox
@@ -102,6 +115,7 @@ mipmap ic_launcher_round
 string app_name
 style BottomNav_Active
 style BottomNav_Inactive
+style ShapeAppearance_Imec_Circle
 style TextAppearance_Imec_Body
 style TextAppearance_Imec_Body_Regular
 style TextAppearance_Imec_Caption
@@ -123,12 +137,12 @@ style TextAppearance_Imec_Title3_Semibold
 style Theme_ImecUIKit
 style Widget_Imec_Button_Primary
 style Widget_Imec_Button_Secondary
-styleable ImecButton android_text
+styleable ImecButton android_enabled android_text
 styleable ImecCheckbox android_checked
-styleable ImecInput android_enabled android_hint android_maxLines android_text
+styleable ImecInput android_enabled android_hint android_maxLines android_text inputType
 styleable ImecLandingCard landing_image landing_subtitle landing_title
 styleable ImecSelect select_hint select_label
-styleable ImecTertiaryButton android_text icon iconGravity iconPadding
+styleable ImecTertiaryButton android_text android_textColor icon iconGravity iconPadding
 styleable ImecTimer initial_seconds title_text
 xml backup_rules
 xml data_extraction_rules

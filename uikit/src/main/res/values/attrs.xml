@@ -3,6 +3,7 @@
     <!-- Button -->
     <declare-styleable name="ImecButton">
         <attr name="android:text" format="string" />
+        <attr name="android:enabled" />
     </declare-styleable>
 
     <!-- Tertiary Button -->
@@ -11,6 +12,7 @@
         <attr name="icon" format="reference" />        <!-- сюда можно передать любую иконку -->
         <attr name="iconPadding" format="dimension" />   <!-- добавили -->
         <attr name="iconGravity" />
+        <attr name="android:textColor" format="color" />
     </declare-styleable>
 
     <!-- Text Input -->
@@ -19,6 +21,12 @@
         <attr name="android:text" format="string" />
         <attr name="android:enabled" format="boolean" />
         <attr name="android:maxLines" />
+        <attr name="inputType" format="enum">
+            <enum name="text" value="0" />
+            <enum name="password" value="1" />
+            <enum name="email" value="2" />
+            <enum name="phone" value="3" />
+        </attr>
     </declare-styleable>
 
     <!-- Checkbox -->
