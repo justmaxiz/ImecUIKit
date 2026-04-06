@@ -17,6 +17,7 @@ int color color_black 0x0
 int color color_error 0x0
 int color color_on_primary 0x0
 int color color_primary 0x0
+int color color_primary_70 0x0
 int color color_primary_inactive 0x0
 int color color_primary_variant 0x0
 int color color_stroke 0x0
@@ -26,9 +27,11 @@ int color color_surface 0x0
 int color color_white 0x0
 int color text_disabled 0x0
 int color text_gold 0x0
+int color text_green 0x0
 int color text_placeholder 0x0
 int color text_primary 0x0
 int color text_secondary 0x0
+int color text_silver 0x0
 int color text_white 0x0
 int dimen bottom_bar_height 0x0
 int dimen button_height 0x0
@@ -45,10 +48,13 @@ int dimen spacing_32 0x0
 int dimen spacing_4 0x0
 int dimen spacing_48 0x0
 int dimen spacing_8 0x0
+int drawable bg_badge_primary 0x0
 int drawable bg_circle_pink 0x0
 int drawable bg_dot 0x0
+int drawable ic_avatar_example 0x0
 int drawable ic_change_appskin 0x0
 int drawable ic_change_language 0x0
+int drawable ic_crown 0x0
 int drawable ic_dropdown 0x0
 int drawable ic_eye 0x0
 int drawable ic_landing_card_arrow 0x0
@@ -79,10 +85,16 @@ int id imec_checkbox 0x0
 int id imec_edit_text 0x0
 int id imec_tertiary_button 0x0
 int id input_layout 0x0
+int id iv_guest_avatar 0x0
+int id iv_host_avatar 0x0
+int id iv_player_avatar 0x0
+int id iv_rank_crown 0x0
 int id landing_card_root 0x0
 int id landing_image 0x0
 int id landing_subtitle 0x0
 int id landing_title 0x0
+int id layout_guest 0x0
+int id ll_players_container 0x0
 int id nav_chat 0x0
 int id nav_discover 0x0
 int id nav_placeholder 0x0
@@ -99,12 +111,32 @@ int id text 0x0
 int id timer_count 0x0
 int id timer_title 0x0
 int id tv_error_message 0x0
+int id tv_extra_guests 0x0
+int id tv_game_name 0x0
+int id tv_game_price 0x0
+int id tv_game_status 0x0
+int id tv_game_title 0x0
+int id tv_guest_badge 0x0
+int id tv_guest_name 0x0
+int id tv_host_badge 0x0
+int id tv_host_name 0x0
+int id tv_player_categories 0x0
+int id tv_player_name 0x0
+int id tv_player_rank 0x0
+int id tv_player_status 0x0
+int id tv_status_label 0x0
+int id tv_vs 0x0
+int id tv_vs_text 0x0
+int id tv_winning_price 0x0
 int layout view_imec_bottom_bar 0x0
 int layout view_imec_button 0x0
 int layout view_imec_checkbox 0x0
+int layout view_imec_details_players_card 0x0
+int layout view_imec_game_card 0x0
 int layout view_imec_input 0x0
 int layout view_imec_landing_card 0x0
 int layout view_imec_pagination 0x0
+int layout view_imec_player_card 0x0
 int layout view_imec_select 0x0
 int layout view_imec_tertiary_button 0x0
 int layout view_imec_timer 0x0
@@ -139,8 +171,9 @@ int style Widget_Imec_Button_Secondary 0x0
 int[] styleable ImecButton { 0x101000e, 0x101014f }
 int styleable ImecButton_android_enabled 0
 int styleable ImecButton_android_text 1
-int[] styleable ImecCheckbox { 0x1010106 }
+int[] styleable ImecCheckbox { 0x1010106, 0x101014f }
 int styleable ImecCheckbox_android_checked 0
+int styleable ImecCheckbox_android_text 1
 int[] styleable ImecInput { 0x101000e, 0x1010150, 0x1010153, 0x101014f, 0x0 }
 int styleable ImecInput_android_enabled 0
 int styleable ImecInput_android_hint 1

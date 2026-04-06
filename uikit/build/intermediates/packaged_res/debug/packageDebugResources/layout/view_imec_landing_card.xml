@@ -6,7 +6,7 @@
     <com.google.android.material.card.MaterialCardView
         android:id="@+id/landing_card_root"
         android:layout_width="match_parent"
-        android:layout_height="wrap_content"
+        android:layout_height="169dp"
         app:cardBackgroundColor="@color/color_primary"
         app:cardCornerRadius="@dimen/radius_medium"
         app:cardElevation="0dp"

@@ -1,0 +1,210 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <com.google.android.material.card.MaterialCardView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginVertical="8dp"
+        app:cardCornerRadius="10dp"
+        app:cardElevation="0dp"
+        app:strokeColor="@color/color_primary"
+        app:strokeWidth="1dp"
+        app:cardBackgroundColor="@android:color/white">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <ImageView
+                android:id="@+id/iv_host_avatar"
+                android:layout_width="27dp"
+                android:layout_height="27dp"
+                android:layout_marginTop="8dp"
+                android:layout_marginStart="21dp"
+                android:src="@drawable/ic_avatar_example"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintStart_toStartOf="parent" />
+
+            <TextView
+                android:id="@+id/tv_host_badge"
+                android:layout_width="20dp"
+                android:layout_height="9dp"
+                android:background="@drawable/bg_badge_primary"
+                android:text="Host"
+                android:textColor="@color/text_white"
+                android:textAppearance="@style/TextAppearance.Imec.Caption2.Regular"
+                android:textSize="4sp"
+                android:textAlignment="center"
+                app:layout_constraintBottom_toTopOf="@id/iv_host_avatar"
+                app:layout_constraintEnd_toStartOf="@id/iv_host_avatar"
+                app:layout_constraintStart_toStartOf="@id/iv_host_avatar"
+                app:layout_constraintTop_toTopOf="@id/iv_host_avatar" />
+
+            <TextView
+                android:id="@+id/tv_host_name"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="3dp"
+                android:text="Scott Brown"
+                android:textColor="@color/text_primary"
+                android:textAppearance="@style/TextAppearance.Imec.Caption2"
+                android:textSize="6sp"
+                app:layout_constraintEnd_toEndOf="@id/iv_host_avatar"
+                app:layout_constraintStart_toStartOf="@id/iv_host_avatar"
+                app:layout_constraintTop_toBottomOf="@id/iv_host_avatar" />
+
+            <TextView
+                android:id="@+id/tv_vs"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="16dp"
+                android:text="VS"
+                android:textColor="@color/color_primary"
+                android:textSize="20sp"
+                android:textAppearance="@style/TextAppearance.Imec.Title2"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintStart_toEndOf="@id/iv_host_avatar"
+                app:layout_constraintTop_toTopOf="parent"/>
+
+            <ImageView
+                android:id="@+id/iv_guest_avatar"
+                android:layout_width="27dp"
+                android:layout_height="27dp"
+                android:layout_marginStart="16dp"
+                android:src="@drawable/ic_avatar_example"
+                app:layout_constraintStart_toEndOf="@id/tv_vs"
+                app:layout_constraintTop_toTopOf="@id/iv_host_avatar" />
+
+            <TextView
+                android:id="@+id/tv_guest_badge"
+                android:layout_width="20dp"
+                android:layout_height="9dp"
+                android:background="@drawable/bg_badge_primary"
+                android:text="Guest"
+                android:textColor="@color/text_white"
+                android:textAppearance="@style/TextAppearance.Imec.Caption2.Regular"
+                android:textSize="4sp"
+                android:textAlignment="center"
+                app:layout_constraintBottom_toTopOf="@id/iv_guest_avatar"
+                app:layout_constraintEnd_toStartOf="@id/iv_guest_avatar"
+                app:layout_constraintStart_toStartOf="@id/iv_guest_avatar"
+                app:layout_constraintTop_toTopOf="@id/iv_guest_avatar" />
+
+            <TextView
+                android:id="@+id/tv_guest_name"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="3dp"
+                android:text="Scott Brown"
+                android:textColor="@color/text_primary"
+                android:textAppearance="@style/TextAppearance.Imec.Caption2"
+                android:textSize="6sp"
+                app:layout_constraintEnd_toEndOf="@id/iv_guest_avatar"
+                app:layout_constraintStart_toStartOf="@id/iv_guest_avatar"
+                app:layout_constraintTop_toBottomOf="@id/iv_guest_avatar" />
+
+            <TextView
+                android:id="@+id/tv_extra_guests"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="4dp"
+                android:text="+3"
+                android:textAppearance="@style/TextAppearance.Imec.Caption2"
+                android:textSize="6sp"
+                android:textColor="@color/color_primary"
+                app:layout_constraintBottom_toBottomOf="@id/iv_guest_avatar"
+                app:layout_constraintStart_toEndOf="@id/iv_guest_avatar"
+                app:layout_constraintTop_toTopOf="@id/iv_guest_avatar"
+                tools:visibility="visible" />
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="32dp"
+                android:baselineAligned="false"
+                android:orientation="horizontal"
+                android:weightSum="3"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toEndOf="@id/tv_extra_guests"
+                app:layout_constraintTop_toTopOf="parent">
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:gravity="center"
+                    android:orientation="vertical">
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Game Name:"
+                        android:textColor="@color/text_primary"
+                        android:textAppearance="@style/TextAppearance.Imec.Caption2.Regular"
+                        android:textSize="6sp"/>
+                    <TextView
+                        android:id="@+id/tv_game_name"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="6dp"
+                        android:text="Halo 5"
+                        android:textColor="@color/color_primary"
+                        android:textAppearance="@style/TextAppearance.Imec.Caption2"
+                        android:textSize="6sp" />
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:gravity="center"
+                    android:orientation="vertical">
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Status:"
+                        android:textColor="@color/text_primary"
+                        android:textAppearance="@style/TextAppearance.Imec.Caption2.Regular"
+                        android:textSize="6sp" />
+                    <TextView
+                        android:id="@+id/tv_game_status"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="6dp"
+                        android:text="Open"
+                        android:textColor="@color/color_primary"
+                        android:textAppearance="@style/TextAppearance.Imec.Caption2"
+                        android:textSize="6sp" />
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:gravity="center"
+                    android:orientation="vertical">
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Winning Price:"
+                        android:textColor="@color/text_primary"
+                        android:textAppearance="@style/TextAppearance.Imec.Caption2.Regular"
+                        android:textSize="6sp" />
+                    <TextView
+                        android:id="@+id/tv_winning_price"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="6dp"
+                        android:text="$4,000"
+                        android:textColor="@color/color_primary"
+                        android:textAppearance="@style/TextAppearance.Imec.Caption2"
+                        android:textSize="6sp" />
+                </LinearLayout>
+
+            </LinearLayout>
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </com.google.android.material.card.MaterialCardView>
+</merge>

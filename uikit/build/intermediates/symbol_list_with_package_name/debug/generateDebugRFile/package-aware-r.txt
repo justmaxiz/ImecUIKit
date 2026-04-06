@@ -18,6 +18,7 @@ color color_black
 color color_error
 color color_on_primary
 color color_primary
+color color_primary_70
 color color_primary_inactive
 color color_primary_variant
 color color_stroke
@@ -27,9 +28,11 @@ color color_surface
 color color_white
 color text_disabled
 color text_gold
+color text_green
 color text_placeholder
 color text_primary
 color text_secondary
+color text_silver
 color text_white
 dimen bottom_bar_height
 dimen button_height
@@ -46,10 +49,13 @@ dimen spacing_32
 dimen spacing_4
 dimen spacing_48
 dimen spacing_8
+drawable bg_badge_primary
 drawable bg_circle_pink
 drawable bg_dot
+drawable ic_avatar_example
 drawable ic_change_appskin
 drawable ic_change_language
+drawable ic_crown
 drawable ic_dropdown
 drawable ic_eye
 drawable ic_landing_card_arrow
@@ -80,10 +86,16 @@ id imec_checkbox
 id imec_edit_text
 id imec_tertiary_button
 id input_layout
+id iv_guest_avatar
+id iv_host_avatar
+id iv_player_avatar
+id iv_rank_crown
 id landing_card_root
 id landing_image
 id landing_subtitle
 id landing_title
+id layout_guest
+id ll_players_container
 id nav_chat
 id nav_discover
 id nav_placeholder
@@ -100,12 +112,32 @@ id text
 id timer_count
 id timer_title
 id tv_error_message
+id tv_extra_guests
+id tv_game_name
+id tv_game_price
+id tv_game_status
+id tv_game_title
+id tv_guest_badge
+id tv_guest_name
+id tv_host_badge
+id tv_host_name
+id tv_player_categories
+id tv_player_name
+id tv_player_rank
+id tv_player_status
+id tv_status_label
+id tv_vs
+id tv_vs_text
+id tv_winning_price
 layout view_imec_bottom_bar
 layout view_imec_button
 layout view_imec_checkbox
+layout view_imec_details_players_card
+layout view_imec_game_card
 layout view_imec_input
 layout view_imec_landing_card
 layout view_imec_pagination
+layout view_imec_player_card
 layout view_imec_select
 layout view_imec_tertiary_button
 layout view_imec_timer
@@ -138,7 +170,7 @@ style Theme_ImecUIKit
 style Widget_Imec_Button_Primary
 style Widget_Imec_Button_Secondary
 styleable ImecButton android_enabled android_text
-styleable ImecCheckbox android_checked
+styleable ImecCheckbox android_checked android_text
 styleable ImecInput android_enabled android_hint android_maxLines android_text inputType
 styleable ImecLandingCard landing_image landing_subtitle landing_title
 styleable ImecSelect select_hint select_label

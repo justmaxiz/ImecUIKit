@@ -1,0 +1,176 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merge xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <com.google.android.material.card.MaterialCardView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="16dp"
+        android:layout_marginVertical="8dp"
+        app:cardCornerRadius="24dp"
+        app:cardElevation="0dp"
+        app:strokeColor="@color/color_primary"
+        app:strokeWidth="1.5dp"
+        app:cardBackgroundColor="@android:color/white">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="20dp">
+
+            <TextView
+                android:id="@+id/tv_game_title"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:text="NFS(Rivals 2)"
+                android:textAppearance="@style/TextAppearance.Imec.Caption2"
+                app:layout_constraintEnd_toStartOf="@+id/tv_game_price"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <TextView
+                android:id="@+id/tv_game_price"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="$4000"
+                android:textColor="@color/color_primary"
+                android:textAppearance="@style/TextAppearance.Imec.Caption2"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintTop_toTopOf="parent" />
+
+            <TextView
+                android:id="@+id/tv_status_label"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:text="Status: "
+                android:textAppearance="@style/TextAppearance.Imec.Caption2.Regular"
+                android:textSize="6sp"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/tv_game_title" />
+
+            <TextView
+                android:id="@+id/tv_game_status"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Open"
+                android:textColor="@color/color_primary"
+                android:textAppearance="@style/TextAppearance.Imec.Caption2"
+                android:textSize="6sp"
+                app:layout_constraintBottom_toBottomOf="@id/tv_status_label"
+                app:layout_constraintStart_toEndOf="@id/tv_status_label"
+                app:layout_constraintTop_toTopOf="@id/tv_status_label" />
+
+
+            <LinearLayout
+                android:id="@+id/ll_players_container"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="31dp"
+                android:gravity="center"
+                android:orientation="horizontal"
+                app:layout_constraintTop_toBottomOf="@id/tv_status_label">
+
+                <androidx.constraintlayout.widget.ConstraintLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content">
+
+                    <ImageView
+                        android:id="@+id/iv_host_avatar"
+                        android:layout_width="42dp"
+                        android:layout_height="42dp"
+                        android:layout_margin="8dp"
+                        android:src="@drawable/ic_avatar_example"
+                        app:layout_constraintEnd_toEndOf="parent"
+                        app:layout_constraintStart_toStartOf="parent"
+                        app:layout_constraintTop_toTopOf="parent" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:background="@drawable/bg_badge_primary"
+                        android:paddingHorizontal="10dp"
+                        android:paddingVertical="2dp"
+                        android:text="Host"
+                        android:textColor="@color/text_white"
+                        android:textAppearance="@style/TextAppearance.Imec.Caption2.Regular"
+                        android:textSize="6sp"
+                        app:layout_constraintBottom_toTopOf="@id/iv_host_avatar"
+                        app:layout_constraintEnd_toStartOf="@id/iv_host_avatar"
+                        app:layout_constraintStart_toStartOf="@id/iv_host_avatar"
+                        app:layout_constraintTop_toTopOf="@id/iv_host_avatar" />
+
+                    <TextView
+                        android:id="@+id/tv_host_name"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="8dp"
+                        android:text="Scott Brown"
+                        android:textAppearance="@style/TextAppearance.Imec.Caption2"
+                        android:textSize="8sp"
+                        app:layout_constraintEnd_toEndOf="parent"
+                        app:layout_constraintStart_toStartOf="parent"
+                        app:layout_constraintTop_toBottomOf="@id/iv_host_avatar" />
+                </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+                <TextView
+                    android:id="@+id/tv_vs_text"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginHorizontal="24dp"
+                    android:text="VS"
+                    android:textColor="@color/color_primary"
+                    android:textAppearance="@style/TextAppearance.Imec.Title3"
+                    android:textStyle="bold"/>
+
+
+                <androidx.constraintlayout.widget.ConstraintLayout
+                    android:id="@+id/layout_guest"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content">
+
+                    <ImageView
+                        android:id="@+id/iv_guest_avatar"
+                        android:layout_width="42dp"
+                        android:layout_height="42dp"
+                        android:layout_margin="8dp"
+                        android:src="@drawable/ic_avatar_example"
+                        app:layout_constraintEnd_toEndOf="parent"
+                        app:layout_constraintStart_toStartOf="parent"
+                        app:layout_constraintTop_toTopOf="parent" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:background="@drawable/bg_badge_primary"
+                        android:paddingHorizontal="10dp"
+                        android:paddingVertical="2dp"
+                        android:text="Guest"
+                        android:textColor="@color/text_white"
+                        android:textAppearance="@style/TextAppearance.Imec.Caption2.Regular"
+                        android:textSize="6sp"
+                        app:layout_constraintBottom_toTopOf="@id/iv_guest_avatar"
+                        app:layout_constraintEnd_toStartOf="@id/iv_guest_avatar"
+                        app:layout_constraintStart_toStartOf="@id/iv_guest_avatar"
+                        app:layout_constraintTop_toTopOf="@id/iv_guest_avatar" />
+
+                    <TextView
+                        android:id="@+id/tv_guest_name"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="8dp"
+                        android:text="Waiting..."
+                        android:textColor="#000000"
+                        android:textSize="12sp"
+                        android:textStyle="bold"
+                        app:layout_constraintEnd_toEndOf="parent"
+                        app:layout_constraintStart_toStartOf="parent"
+                        app:layout_constraintTop_toBottomOf="@id/iv_guest_avatar" />
+                </androidx.constraintlayout.widget.ConstraintLayout>
+
+            </LinearLayout>
+        </androidx.constraintlayout.widget.ConstraintLayout>
+    </com.google.android.material.card.MaterialCardView>
+</merge>

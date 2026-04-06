@@ -47,6 +47,9 @@ public class ImecCheckbox extends FrameLayout {
             boolean checked = a.getBoolean(R.styleable.ImecCheckbox_android_checked, false);
             checkBox.setChecked(checked);
 
+            String text = a.getString(R.styleable.ImecCheckbox_android_text);
+            checkBox.setText(text);
+
             a.recycle();
         }
     }

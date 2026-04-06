@@ -70,4 +70,19 @@ public class ImecBottomBar extends FrameLayout {
     public BottomNavigationView getStandardNavView() {
         return navView;
     }
+
+    public void clearSelection() {
+        if (navView != null && navView.getMenu() != null) {
+            // Временно отключаем эксклюзивное выделение
+            navView.getMenu().setGroupCheckable(0, true, false);
+
+            // Снимаем выбор со всех пунктов
+            for (int i = 0; i < navView.getMenu().size(); i++) {
+                navView.getMenu().getItem(i).setChecked(false);
+            }
+
+            // Включаем обратно
+            navView.getMenu().setGroupCheckable(0, true, true);
+        }
+    }
 }

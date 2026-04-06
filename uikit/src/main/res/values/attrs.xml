@@ -32,6 +32,7 @@
     <!-- Checkbox -->
     <declare-styleable name="ImecCheckbox">
         <attr name="android:checked" format="boolean" />
+        <attr name="android:text" format="string"/>
     </declare-styleable>
     <declare-styleable name="ImecTimer">
         <attr name="title_text" format="string" />

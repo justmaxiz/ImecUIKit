@@ -7,6 +7,7 @@
     <color name="color_error">#FF3B30</color>
     <color name="color_on_primary">#FFFFFF</color>
     <color name="color_primary">#FA5176</color>
+    <color name="color_primary_70">#70FA5075</color>
     <color name="color_primary_inactive">#FED4DD</color>
     <color name="color_primary_variant">#FF4D6F</color>
     <color name="color_stroke">#E5E5EA</color>
@@ -16,9 +17,11 @@
     <color name="color_white">#40000000</color>
     <color name="text_disabled">#A8A8A8</color>
     <color name="text_gold">#F4C73E</color>
+    <color name="text_green">#00FF00</color>
     <color name="text_placeholder">#C7C7CC</color>
     <color name="text_primary">#1C1C1E</color>
     <color name="text_secondary">#8E8E93</color>
+    <color name="text_silver">#B7B7B7</color>
     <color name="text_white">#FFFFFF</color>
     <dimen name="bottom_bar_height">80dp</dimen>
     <dimen name="button_height">58dp</dimen>
@@ -145,6 +148,7 @@
     </declare-styleable>
     <declare-styleable name="ImecCheckbox">
         <attr format="boolean" name="android:checked"/>
+        <attr format="string" name="android:text"/>
     </declare-styleable>
     <declare-styleable name="ImecInput">
         <attr format="string" name="android:hint"/>
